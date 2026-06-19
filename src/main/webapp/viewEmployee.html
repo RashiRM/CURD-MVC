@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>View Employees</title>
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body{
+            background:#f4f6f9;
+            padding:30px;
+        }
+
+        .container{
+            max-width:1000px;
+            margin:auto;
+            background:white;
+            padding:25px;
+            border-radius:10px;
+            box-shadow:0 3px 10px rgba(0,0,0,0.2);
+        }
+
+        h2{
+            text-align:center;
+            margin-bottom:20px;
+            color:#333;
+        }
+
+        table{
+            width:100%;
+            border-collapse:collapse;
+            margin-top:20px;
+        }
+
+        th, td{
+            border:1px solid #ddd;
+            padding:12px;
+            text-align:center;
+        }
+
+        th{
+            background:#3498db;
+            color:white;
+        }
+
+        tr:nth-child(even){
+            background:#f2f2f2;
+        }
+
+        tr:hover{
+            background:#eaf2ff;
+        }
+
+        .back-btn{
+            display:inline-block;
+            margin-top:20px;
+            text-decoration:none;
+            background:#3498db;
+            color:white;
+            padding:10px 15px;
+            border-radius:5px;
+        }
+
+        .back-btn:hover{
+            background:#2980b9;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+
+    <h2>Employee Records</h2>
+
+    <table>
+
+        <tr>
+            <th>Employee ID</th>
+            <th>Name</th>
+            <th>Email</th>
+            <th>Department</th>
+            <th>Salary</th>
+        </tr>
+
+        <!-- Sample Data -->
+        <tr>
+            <td>101</td>
+            <td>John Doe</td>
+            <td>john@example.com</td>
+            <td>IT</td>
+            <td>50000</td>
+        </tr>
+
+        <tr>
+            <td>102</td>
+            <td>Jane Smith</td>
+            <td>jane@example.com</td>
+            <td>HR</td>
+            <td>45000</td>
+        </tr>
+
+    </table>
+
+    <a href="dashboard.html" class="back-btn">
+        Back to Dashboard
+    </a>
+
+</div>
+
+</body>
+</html>
